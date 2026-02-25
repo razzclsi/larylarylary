@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GIFTS!! 🤍</title>
+    <style>
+        body {
+            background: #fff1f5;
+            text-align: center;
+            font-family: "Comic Sans MS", cursive;
+            padding-top: 50px;
+            color: #ff6b81;
+        }
+
+        /* The "Border" Message */
+        .header-container {
+            border: 4px dashed #ff6b81;
+            display: inline-block;
+            padding: 20px 40px;
+            border-radius: 25px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin: 0;
+        }
+
+        /* The Button Grid */
+        .button-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 150px);
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .gift-button {
+            background: white;
+            border: 3px solid #ff6b81;
+            border-radius: 20px;
+            padding: 20px;
+            cursor: pointer;
+            transition: transform 0.2s, background 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .gift-button:hover {
+            transform: scale(1.05);
+            background: #ffe4ea;
+        }
+
+        .gift-button img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+        }
+
+        p {
+            font-size: 18px;
+            color: #555;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-container">
+        <h1>Pick one baby!! 🤍</h1>
+    </div>
+
+    <p>I hope you like it, I love you!</p>
+
+    <div class="button-grid">
+        <div class="gift-button" onclick="alert('Photo Gallery Opening!')">
+            <img src="photo2.jpeg" alt="Photos">
+        </div>
+
+        <div class="gift-button" onclick="alert('Virtual Bouquet for you!')">
+            <img src="bouquet.jpeg" alt="Flowers">
+        </div>
+
+        <div class="gift-button" onclick="alert('Our Love is Locked!')">
+            <img src="heart1.jpeg" alt="Locks">
+        </div>
+
+        <div class="gift-button" onclick="alert('Reading Love Letter...')">
+            <img src="letter.jpeg" alt="Letter">
+        </div>
+    </div>
+
+</body>
+</html>
